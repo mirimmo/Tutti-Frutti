@@ -6,3 +6,5 @@ V2: Expanded Persian object vocabulary, Persian-first recognition for Object in 
 V3: Balanced rotation across all selected categories; difficulty is a preference rather than a category exclusion. Each category appears once per full rotation, with least-used letter pairs preferred. Start a new game to use the new rotation.
 
 V4: Removed Vegetable, Clothing and Singer; added Celebrity with multilingual examples and AI validation. Start a new game for the 16-category rotation. Existing saved games retain their original questions.
+
+V5: Persian-first mixed recognition; records answer audio in mixed mode and sends it to Gemini Flash for direct multilingual validation when local recognition cannot validate an answer, including timeout. Microphone permission required; audio is sent to Google for validation, not saved by the app. Fixed-language modes retain browser recognition. Live API compatibility, quotas and latency require testing.
