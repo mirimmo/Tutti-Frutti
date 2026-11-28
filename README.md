@@ -8,3 +8,5 @@ V3: Balanced rotation across all selected categories; difficulty is a preference
 V4: Removed Vegetable, Clothing and Singer; added Celebrity with multilingual examples and AI validation. Start a new game for the 16-category rotation. Existing saved games retain their original questions.
 
 V5: Persian-first mixed recognition; records answer audio in mixed mode and sends it to Gemini Flash for direct multilingual validation when local recognition cannot validate an answer, including timeout. Microphone permission required; audio is sent to Google for validation, not saved by the app. Fixed-language modes retain browser recognition. Live API compatibility, quotas and latency require testing.
+
+V6: Mobile mixed mode monitors microphone audio locally for speech followed by 650 ms of silence and submits the recording immediately, without waiting for browser final transcription or timeout. Desktop recognition unchanged. Mobile audio capture starts the countdown; browser recognition restarts do not reset it. If audio monitoring is unavailable, existing recognition and timeout fallback remain. Noise may trigger early submission; real-device testing required.
